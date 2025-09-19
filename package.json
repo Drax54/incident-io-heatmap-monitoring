@@ -1,0 +1,39 @@
+{
+  "name": "incident-dashboard",
+  "version": "1.0.0",
+  "description": "Real-time incident heatmap & SLA dashboard",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@incident-dashboard/api & npm run dev --workspace=@incident-dashboard/web",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "lint:fix": "npm run lint:fix --workspaces",
+    "format": "npm run format --workspaces",
+    "clean": "rm -rf node_modules apps/*/node_modules apps/*/dist",
+    "install:all": "npm install && npm install --workspaces"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "incident-management",
+    "dashboard",
+    "real-time",
+    "sla",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
