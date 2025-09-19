@@ -346,7 +346,18 @@ This project was created for the incident.io developer competition and showcases
 
 ---
 
+## 👨‍💻 About the Developer
+
+**Built with ❤️ by [Rahul Patel](https://rahulpatel.me/)**
+
+Rahul Patel is a Growth Marketing Leader and SEO Strategist with 8+ years of experience helping B2B SaaS and enterprise companies scale revenue through data-driven, AI-powered strategies. Currently leading performance marketing at Holistic AI, specializing in Generative Engine Optimization (GEO), LLM-native SEO, and building demand engines that drive 70%+ of pipeline growth.
+
+**Connect with Rahul:**
+- 🌐 **Website**: [https://rahulpatel.me/](https://rahulpatel.me/)
+- 💼 **LinkedIn**: [https://www.linkedin.com/in/rahulpatel84/](https://www.linkedin.com/in/rahulpatel84/)
+
+---
+
 *Built with ❤️ for the incident.io developer community*
-*Rahul Patel*
 
 
